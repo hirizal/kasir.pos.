@@ -1,0 +1,11 @@
+# Folder cache otomatis saat Python dijalankan
+__pycache__/
+*.py[cod]
+
+# Virtual environment (ukurannya besar, tidak perlu di-upload)
+venv/
+.venv/
+env/
+
+# File rahasia seperti password, token, atau konfigurasi lokal
+.env
